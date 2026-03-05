@@ -6,7 +6,7 @@ Sistema de recomendação de filmes com machine learning treinado diretamente no
 
 ## 📌 Sobre o Projeto
 
-O sistema aprende as preferências de cada usuário com base no histórico de filmes assistidos e recomenda novos títulos personalizados. O modelo é treinado localmente no browser usando **TensorFlow.js** em um **Web Worker**, mantendo a interface responsiva durante o processo. Os vetores treinados são persistidos no **PostgreSQL com pgvector**, eliminando a necessidade de retreinamento a cada acesso.
+O sistema aprende as preferências de cada usuário com base no histórico de filmes assistidos e recomenda novos títulos personalizados. O modelo é treinado localmente no browser usando **TensorFlow.js** em um **Web Worker**. Os vetores treinados são persistidos no **PostgreSQL com pgvector**, eliminando a necessidade de retreinamento a cada acesso.
 
 ---
 
@@ -167,9 +167,9 @@ PORT=3001
 
 ## 📊 Dataset
 
-- **9.957 filmes** da plataforma Netflix (títulos, gênero, rating IMDb, classificação etária, descrição)
+- **9.957 filmes** (títulos, gênero, rating IMDb, classificação etária, descrição)
 - **5 perfis de usuários** com 50 filmes assistidos cada
-- Fonte: dataset público de filmes Netflix disponível no Kaggle
+- Fonte: dataset público de filmes IMDb disponível no Kaggle
 
 ---
 
